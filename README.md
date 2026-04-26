@@ -170,10 +170,12 @@ npm start
 
 ---
 
-## Contributing
+## Contributors
 
-Contributions are welcome. Fork the repo, create a branch, commit changes, and open a pull request.
-
+suraj kumar singh(backend developer)
+suyash saxena(database manager)
+tarun chauhan(frontend)
+shyam vaderiya(frontend)
 ---
 
 ## License
