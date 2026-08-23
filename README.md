@@ -1,156 +1,378 @@
-# Project Management System
+# 🚀 TaskFlow — Project Management System
 
-A full-stack Project Management System designed to help users create projects, manage tasks, and track progress efficiently.  
-The application is built with a separated frontend and backend architecture for scalability and maintainability.
+<p align="center">
+  <b>A full-stack project management platform for organizing projects, managing tasks, and tracking progress.</b>
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/API-Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+</p>
 
-## Table of Contents
-- Overview
-- Features
-- Tech Stack
-- Project Structure
-- Installation
-- Environment Setup
-- Running the Application
-- Usage
-- Screenshots
-- Future Improvements
-- Contributing
-- License
-
----
-
-## Overview
-
-This Project Management System allows users to:
-- Create and manage multiple projects
-- Add, update, and track tasks
-- Monitor task progress and status
-- Maintain a clean separation between client and server logic
+<p align="center">
+  📋 Project Management &nbsp; • &nbsp;
+  ✅ Task Tracking &nbsp; • &nbsp;
+  📊 Progress Monitoring &nbsp; • &nbsp;
+  🔌 REST API
+</p>
 
 ---
 
-## Features
+## 📌 Overview
 
-- Project creation and management
-- Task creation and assignment
-- Task status tracking (Pending, In Progress, Completed)
-- RESTful backend architecture
-- Modular and scalable codebase
-- Client–server separation
+**TaskFlow** is a full-stack Project Management System developed during a **hackathon** to help teams organize projects, manage tasks, and track progress efficiently.
 
----
+The application follows a **separated frontend and backend architecture**, making the system easier to maintain, develop, and extend.
 
-## Tech Stack
+Users can create projects, manage tasks, update task statuses, and monitor project progress through a centralized interface.
 
-### Frontend
-- JavaScript
-- React
-- HTML / CSS
+### 🎯 What This Project Demonstrates
 
-### Backend
-- Node.js
-- Express.js
-
-### Database
-- MongoDB
-
-### Tools
-- Git & GitHub
-- npm
-- dotenv
+* Full-stack web application development
+* React frontend development
+* Node.js and Express.js backend development
+* RESTful API architecture
+* MongoDB database integration
+* Client–server separation
+* CRUD-based project and task management
+* Team collaboration and rapid development during a hackathon
 
 ---
 
-## Project Structure
+## ✨ Features
 
+### 📁 Project Management
+
+* Create and manage multiple projects
+* Organize tasks within individual projects
+* Track project-related activity
+
+### ✅ Task Management
+
+* Create and manage tasks
+* Assign tasks to users
+* Update task information
+* Track task status
+* Manage tasks across different projects
+
+### 📊 Progress Tracking
+
+Tasks can be tracked through different states:
+
+```text
+Pending → In Progress → Completed
 ```
+
+This provides a simple way to understand the current state of project work.
+
+---
+
+## 🏗️ Application Architecture
+
+TaskFlow uses a separated frontend and backend architecture:
+
+```text
+                    ┌─────────────────────┐
+                    │     React Client    │
+                    │                     │
+                    │    User Interface   │
+                    └──────────┬──────────┘
+                               │
+                               │ REST API
+                               ▼
+                    ┌─────────────────────┐
+                    │   Node.js + Express │
+                    │                     │
+                    │ Routes / Controllers│
+                    │       / Models      │
+                    └──────────┬──────────┘
+                               │
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │       MongoDB       │
+                    │                     │
+                    │   Application Data  │
+                    └─────────────────────┘
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer                 | Technologies                 |
+| --------------------- | ---------------------------- |
+| **Frontend**          | React, JavaScript, HTML, CSS |
+| **Backend**           | Node.js, Express.js          |
+| **Database**          | MongoDB                      |
+| **API**               | REST API                     |
+| **Development Tools** | npm, Git, GitHub             |
+| **Configuration**     | dotenv                       |
+
+---
+
+## 📂 Project Structure
+
+```text
 project-management-main/
 │
 ├── backend/
-│   ├── controllers/
-│   ├── routes/
-│   ├── models/
 │   ├── config/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
 │   ├── server.js
 │   └── package.json
 │
 ├── client/
-│   ├── src/
 │   ├── public/
+│   ├── src/
 │   └── package.json
 │
-├── README.md
-└── .gitignore
+├── .gitignore
+└── README.md
+```
+
+The backend is organized into separate modules for:
+
+* Routes
+* Controllers
+* Database models
+* Configuration
+* Server initialization
+
+This structure helps keep the application modular and easier to maintain.
+
+---
+
+# 🖥️ Application Preview
+
+## 📊 Dashboard
+
+![Dashboard](Teams.jpeg)
+
+## 📈 Project Analytics
+
+![Project Analytics](project_analytics.jpeg)
+
+## ✅ Project Tasks
+
+![Project Tasks](projects_tasks.jpeg)
+
+---
+
+# ⚙️ Getting Started
+
+## Prerequisites
+
+Make sure the following are installed:
+
+* Node.js
+* npm
+* MongoDB
+* Git
+
+---
+
+## 1. Clone the Repository
+
+```bash
+git clone https://github.com/iamsuyashhhhh/TaskFlow_Project_Management.git
+cd TaskFlow_Project_Management
 ```
 
 ---
 
-## Installation
+## 2. Install Backend Dependencies
 
-### Clone the Repository
-```bash
-git clone https://github.com/iamsuyashhhhh/project-management-main.git
-cd project-management-main
-```
-
-### Install Backend Dependencies
 ```bash
 cd backend
 npm install
 ```
 
-### Install Client Dependencies
+---
+
+## 3. Install Frontend Dependencies
+
+Open a separate terminal:
+
 ```bash
-cd ../client
+cd client
 npm install
 ```
 
 ---
 
-## Environment Setup
+# 🔐 Environment Setup
 
-### Backend
-Create a `.env` file inside `backend/`:
+Create a `.env` file inside the `backend` directory:
 
 ```env
 PORT=5000
 MONGO_URI=your_database_connection_string
 ```
 
-### Client (Optional)
-```env
-REACT_APP_API_URL=http://localhost:5000
-```
+If the frontend requires an API URL, configure it according to the environment configuration used by the project.
+
+> ⚠️ **Important:** Never commit your `.env` file, database credentials, API keys, or other secrets to GitHub.
 
 ---
 
-## Running the Application
+# ▶️ Running the Application
 
-### Start Backend
+## Start Backend
+
 ```bash
 cd backend
 npm start
 ```
 
-### Start Frontend
+The backend will run on the configured port.
+
+## Start Frontend
+
+In a separate terminal:
+
 ```bash
 cd client
 npm start
 ```
 
+The frontend will start using the configured development server.
+
 ---
 
-## Usage
+# 🧭 How It Works
 
-1. Start backend and frontend servers
-2. Open the application in browser
+```text
+1. Start the backend server
+          ↓
+2. Start the React frontend
+          ↓
 3. Create a project
-4. Add and manage tasks
-5. Track progress
+          ↓
+4. Add and assign tasks
+          ↓
+5. Update task status
+          ↓
+6. Track project progress
+```
 
 ---
+
+# 🧠 Key Learning Outcomes
+
+Building TaskFlow provided hands-on experience with:
+
+* Full-stack application development
+* React-based frontend development
+* REST API development
+* Express.js application structure
+* MongoDB database integration
+* Client–server communication
+* CRUD operations
+* Environment-based configuration
+* Modular code organization
+* Collaborative software development
+* Rapid development and delivery in a hackathon environment
+
+---
+
+# 🏆 Hackathon Project
+
+TaskFlow was developed as a **collaborative hackathon project** by a four-member development team.
+
+The project involved working together under a limited timeline to design, develop, integrate, and present a functional full-stack application.
+
+## 👥 Team
+
+| Member             | Role                                                  |
+| ------------------ | ----------------------------------------------------- |
+| **Suyash Saxena**  | 🏆 Team Lead • Full-Stack Developer                   |
+| **Tarun Chauhan**  | 💻 Full-Stack Developer                               |
+| **Suraj Singh**    | 💻 Full-Stack Developer                               |
+| **Shyam Vaderiya** | 💻 Full-Stack Developer • 🔐 Cybersecurity Enthusiast |
+
+---
+
+# 👨‍💻 Team Lead
+
+### Suyash Saxena
+
+**Team Lead • Full-Stack Developer • Computer Engineering Student**
+
+As the **Team Lead**, I helped coordinate the development process and contributed to the technical implementation of the application throughout the hackathon.
+
+### Responsibilities
+
+* 🏆 Led the development team during the hackathon
+* 🏗️ Contributed to the application architecture
+* 💻 Contributed to frontend and backend development
+* 🔗 Helped coordinate frontend, backend, and database integration
+* 🤝 Collaborated with team members throughout development
+* 🚀 Helped coordinate project delivery within the hackathon timeline
+
+<p>
+  <a href="https://github.com/iamsuyashhhhh">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+# 🔮 Future Improvements
+
+Potential improvements for future versions include:
+
+* 🔐 Authentication and authorization
+* 👥 Role-based access control
+* 🖱️ Drag-and-drop task management
+* ☁️ Production deployment
+* 🔔 Notifications and activity updates
+* 📱 Further responsive UI improvements
+
+---
+
+# 🤝 Contributing
+
+Contributions and suggestions are welcome.
+
+```bash
+# Fork the repository
+
+# Create a feature branch
+git checkout -b feature/your-feature
+
+# Commit your changes
+git commit -m "Add your feature"
+
+# Push your branch
+git push origin feature/your-feature
+```
+
+Then open a Pull Request.
+
+---
+
+# 📄 License
+
+This project was developed as a hackathon project and is available for educational and portfolio purposes.
+
+---
+
+# ⭐ Support
+
+If you found **TaskFlow** interesting, consider giving the repository a ⭐ on GitHub.
+
+<p align="center">
+  <b>Built with React, Node.js, Express.js & MongoDB</b>
+  <br/>
+  <sub>Hackathon Project • Team Collaboration • Full-Stack Development</sub>
+</p>
+
 
 ## Screenshots
 
@@ -176,6 +398,4 @@ Contributions are welcome. Fork the repo, create a branch, commit changes, and o
 
 ---
 
-## License
 
-MIT License
